@@ -13,5 +13,7 @@ How are guest lists imported?
 
 What should the import_guests csv file look like?
 `party_name,first_name,last_name,party_type,is_child,category,is_invited,email`
+
 `Party Name,Phred,McPhredson,formal,n,Groom,y,email@domain.tld`
+
 Note: y/n must be used for binary values, not TRUE/FALSE.
