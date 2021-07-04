@@ -9,11 +9,9 @@ How to get started?
 
 visit http://localhost:8000
 
-log in to dashboard or admin interface
-
-http://localhost:8000/dashboard/
-
-http://localhost:8000/admin/
+Log in to dashboard or admin interface
+`http://localhost:8000/dashboard/`
+`http://localhost:8000/admin/`
 
 How are Save the Dates sent?
 `./manage.py send_save_the_dates --send --mark-sent`
