@@ -6,9 +6,13 @@ How to get started?
 `./manage.py migrate`
 `./manage.py createsuperuser`
 `./manage.py runserver`
+
 visit http://localhost:8000
+
 log in to dashboard or admin interface
+
 http://localhost:8000/dashboard/
+
 http://localhost:8000/admin/
 
 How are Save the Dates sent?
